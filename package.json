@@ -1,5 +1,5 @@
 {
-  "name": "bugpack-mcp",
+  "name": "@iflow-mcp/duhuazhu-bugpack",
   "version": "1.0.5",
   "description": "Pack bug screenshots into AI coding instructions with MCP Server integration",
   "author": "duhuazhu",
@@ -37,7 +37,7 @@
   ],
   "type": "module",
   "bin": {
-    "bugpack-mcp": "bin/bugpack.mjs"
+    "iflow-mcp-duhuazhu-bugpack": "bin/bugpack.mjs"
   },
   "files": [
     "bin/",
